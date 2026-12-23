@@ -24,6 +24,8 @@ I work across **offensive and defensive security**, bringing a purple-team minds
 ## 🚀 Projects
 
 - **[Certified Ethical Hacker Portfolio](https://github.com/georgechennattkw/certified-ethical-hacker-portfolio)** — My CEH portfolio showcasing hands-on ethical hacking work, labs, and security projects.
+- **Wazuh Lab** — Home SIEM/XDR lab: manager/indexer/dashboard, agent monitoring, detection rules, alert triage, red/blue USB Rubber Ducky detection.
+- **Bug Bounty Lab** — Authorized bug bounty research: scope verification, passive recon, manual verification, POC evidence, responsible disclosure.
 
 ## 🌱 Currently Learning
 
