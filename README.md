@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm George Louis Joseph 👋
 
-<!--
-**georgechennattkw/georgechennattkw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cyber Security Researcher | CEHv13 (AI) | Purple Teaming | SOC & Wazuh SIEM | Hak5 DuckyScript Certified | Bug Bounty
 
-Here are some ideas to get you started:
+📍 Based in **Kuwait**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work across **offensive and defensive security**, bringing a purple-team mindset to understanding how attacks work — and how to detect, prevent, and respond to them effectively.
+
+## 🔐 About Me
+
+- 🛡️ Cyber Security Researcher focused on offensive and defensive security
+- 🎯 Interested in purple teaming, SOC operations, and security monitoring
+- 🐛 Active in bug bounty and hands-on security research
+- 🤖 Certified Ethical Hacker — **CEHv13 (AI)**
+- 🦆 **Hak5 DuckyScript Certified**
+
+## 🛠️ Skills & Focus Areas
+
+- **Offensive Security:** Ethical hacking, penetration testing, bug bounty, DuckyScript
+- **Defensive Security:** SOC operations, Wazuh SIEM, threat detection and monitoring
+- **Purple Teaming:** Bridging offensive techniques with defensive detection and response
+- **Security Research:** Exploring emerging threats, tools, and techniques
+
+## 🚀 Projects
+
+- **[Certified Ethical Hacker Portfolio](https://github.com/georgechennattkw/certified-ethical-hacker-portfolio)** — My CEH portfolio showcasing hands-on ethical hacking work, labs, and security projects.
+
+## 🌱 Currently Learning
+
+- Wazuh SIEM
+- Kubernetes security
+- Advanced offensive security techniques
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [George Louis Joseph](https://www.linkedin.com/in/george-louis-joseph-37841238b/)
+- **GitHub:** [@georgechennattkw](https://github.com/georgechennattkw)
+
+---
+
+*"Think like an attacker. Defend like a guardian."*
